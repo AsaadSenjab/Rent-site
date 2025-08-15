@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    font-family: "Nata Sans", sans-serif;
+    margin: 0;
+    /*d9bd89*/
+}
+
+.header {
+    background-color: #7D8D86;
+    padding: 5px 0 0 5px;
+    display: flex;
+    /* to let all navigation bar in one line */
+    justify-content: space-between;
+    /* to let photo in left and navi in right and if there another div inside it it will place in the middle*/
+    align-items: center;
+    /*to center it*/
+    padding: 10px 40px 0px 10px;
+    border-radius: 0px 0px 25px 25px;
+    box-shadow: 0px 0px 20px 20px #bec1b2;
+    /*hahaha i did it !!!*/
+}
+
+.links a {
+    /* for a only*/
+    color: rgb(226, 226, 226);
+    padding: 5px 18px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.links a:hover {
+    /*hover for a when you step on them*/
+    background-color: #7b8581;
+}
+
+.button {
+    background-color: #d9bd8b;
+    font-size: 15px;
+    color: #252525;
+    border-radius: 30px;
+    padding: 5px 18px;
+    border: 0px;
+}
+
+.button:hover {
+    background-color: #ad976f;
+}
+
+#btn {
+    position: absolute;
+    /* that i can move it left and right by the next line*/
+    left: 190px;
+    height: 27px;
+}
+
+.landing {
+    /* background-image: url(images/p4.jpg); */
+    background-color: #bec1b2;
+    padding: 25px 40px 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #4d4d4d;
+    border-radius: 0px 0px 20px 20px;
+    /* box-shadow: 1px 1px   #bec1b2; */
+    font-size: 18px;
+}
+
+
+.search input {
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    /*border for no border from outside outline from the inside when you click on it*/
+    padding: 0px 12px;
+    height: 30px;
+}
+
+
+.landing h2 {
+    padding: 0px 0px 20px 0px;
+}
+
+.search{
+    padding: 30px 0px 0px 0px;
+}
+
+.photo img {
+    border-radius: 60px;
+    width: 550px;
+    height: 350px;
+    box-shadow: 10px 10px 15px gray, -5px -5px 15px grey;
+}
+
+.trending-container{
+    padding: 25px 40px 30px 40px;
+}
+
+.trending-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.trending-header h1{
+    margin-top: 0px;
+    margin-bottom: 13px;
+}
+.trending-container span{
+    color: rgb(205, 0, 0);
+    text-transform: uppercase;
+}
+
+.trending-cards{
+    display: flex;
+    gap: 60px;
+}
+
+.cards{
+    width: 300px;
+    background-color: #efe4d0;
+    border-radius: 30px;
+}
+
+.card-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 18px;
+}
+
+.card-info img{
+    width: 50px;
+    height: 50px;
+}
+
+.thumb{
+    border-radius: 30px 30px 0px 0px;
+}
+
+#third{
+    background-color: #bec1b2;
+    border-radius: 40px 40px 40px 40px;
+}
+
+#footer{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+}
+
+#first-icon{
+    text-decoration: none;
+    padding: 3px;
+}
